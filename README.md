@@ -2,7 +2,7 @@
 
 Tutorial notebooks that build quantum error correction from the basics, with short theory and tested code.
 
-## Notebooks (v0.3)
+## Notebooks (v0.4)
 
 | Notebook | Topic |
 |---|---|
@@ -15,6 +15,9 @@ Tutorial notebooks that build quantum error correction from the basics, with sho
 | [07](notebooks/07_circuit_noise.ipynb) | Circuit-level noise and detectors |
 | [08](notebooks/08_surface_code.ipynb) | Rotated surface code threshold |
 | [09](notebooks/09_matching_union_find.ipynb) | Matching and union-find decoders |
+| [10](notebooks/10_xzzx_surface_code.ipynb) | XZZX surface code under biased noise |
+| [11](notebooks/11_cat_repetition.ipynb) | Cat qubits with a repetition code |
+| [12](notebooks/12_ldpc_cat.ipynb) | LDPC-cat codes |
 
 ## Quick start
 
@@ -35,9 +38,11 @@ To edit notebooks interactively, also install `jupyterlab`.
 Notebooks 01-06 use code-capacity noise with perfect syndrome measurement.
 Notebooks 07-09 use a uniform circuit-level noise model; thresholds apply to that model only.
 
+Notebook 10 uses biased code-capacity noise. Notebooks 11 and 12 use an effective Pauli model of cat qubits
+with illustrative constants, not a bosonic simulation.
+
 ## Roadmap
 
-- v0.4: biased noise
 - v0.5: qLDPC codes and modern decoders
 - v1.0: logical operations
 

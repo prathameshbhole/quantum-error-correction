@@ -7,3 +7,4 @@ ipykernel==7.4.0
 nbconvert==7.18.0
 PyMatching==2.4.0
 stim==1.16.0
+ldpc==2.4.1
