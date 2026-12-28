@@ -2,7 +2,7 @@
 
 Tutorial notebooks that build quantum error correction from the basics, with short theory and tested code.
 
-## Notebooks (v0.4)
+## Notebooks (v0.5)
 
 | Notebook | Topic |
 |---|---|
@@ -18,6 +18,9 @@ Tutorial notebooks that build quantum error correction from the basics, with sho
 | [10](notebooks/10_xzzx_surface_code.ipynb) | XZZX surface code under biased noise |
 | [11](notebooks/11_cat_repetition.ipynb) | Cat qubits with a repetition code |
 | [12](notebooks/12_ldpc_cat.ipynb) | LDPC-cat codes |
+| [13](notebooks/13_qldpc_codes.ipynb) | Hypergraph product and gross code |
+| [14](notebooks/14_bposd_relaybp.ipynb) | BP, BP+OSD and Relay-BP |
+| [15](notebooks/15_color_codes.ipynb) | Color-code memory |
 
 ## Quick start
 
@@ -41,9 +44,10 @@ Notebooks 07-09 use a uniform circuit-level noise model; thresholds apply to tha
 Notebook 10 uses biased code-capacity noise. Notebooks 11 and 12 use an effective Pauli model of cat qubits
 with illustrative constants, not a bosonic simulation.
 
+Notebooks 13 and 14 use code-capacity or phenomenological noise. Notebook 15 is circuit-level.
+
 ## Roadmap
 
-- v0.5: qLDPC codes and modern decoders
 - v1.0: logical operations
 
 ## References
@@ -53,6 +57,8 @@ with illustrative constants, not a bosonic simulation.
 - D. Gottesman, arXiv:quant-ph/9705052.
 - C. Gidney, Quantum 5, 497 (2021).
 - N. Delfosse and N. H. Nickerson, Quantum 5, 595 (2021).
+- S. Bravyi et al., Nature 627, 778 (2024).
+- T. Muller et al., arXiv:2506.01779.
 - M. A. Nielsen and I. L. Chuang, *Quantum Computation and Quantum Information*, ch. 8 and 10.
 
 ## License
