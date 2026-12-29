@@ -2,7 +2,7 @@
 
 Tutorial notebooks that build quantum error correction from the basics, with short theory and tested code.
 
-## Notebooks (v0.5)
+## Notebooks (v1.0)
 
 | Notebook | Topic |
 |---|---|
@@ -21,6 +21,8 @@ Tutorial notebooks that build quantum error correction from the basics, with sho
 | [13](notebooks/13_qldpc_codes.ipynb) | Hypergraph product and gross code |
 | [14](notebooks/14_bposd_relaybp.ipynb) | BP, BP+OSD and Relay-BP |
 | [15](notebooks/15_color_codes.ipynb) | Color-code memory |
+| [16](notebooks/16_surgery_magic_states.ipynb) | Lattice surgery and magic state distillation |
+| [17](notebooks/17_neural_decoder.ipynb) | A small neural decoder |
 
 ## Quick start
 
@@ -46,9 +48,17 @@ with illustrative constants, not a bosonic simulation.
 
 Notebooks 13 and 14 use code-capacity or phenomenological noise. Notebook 15 is circuit-level.
 
-## Roadmap
+Notebook 16 simulates lattice surgery without noise. Notebook 17 is circuit-level.
 
-- v1.0: logical operations
+The repository is hardware-independent: no device calibration or native gate set is modelled.
+Notebooks 11 and 12 are specific to cat qubits.
+
+## Layout
+
+- `src/qec/`: codes, noise models and decoders
+- `notebooks/`: tutorials, saved with outputs
+- `tests/`: checks for `src/qec`
+- `results/`: plots written by the notebooks
 
 ## References
 
@@ -59,6 +69,8 @@ Notebooks 13 and 14 use code-capacity or phenomenological noise. Notebook 15 is 
 - N. Delfosse and N. H. Nickerson, Quantum 5, 595 (2021).
 - S. Bravyi et al., Nature 627, 778 (2024).
 - T. Muller et al., arXiv:2506.01779.
+- C. Horsman et al., New J. Phys. 14, 123011 (2012).
+- S. Bravyi and A. Kitaev, Phys. Rev. A 71, 022316 (2005).
 - M. A. Nielsen and I. L. Chuang, *Quantum Computation and Quantum Information*, ch. 8 and 10.
 
 ## License
