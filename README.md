@@ -2,7 +2,7 @@
 
 Tutorial notebooks that build quantum error correction from the basics, with short theory and tested code.
 
-## Notebooks (v1.0)
+## Notebooks (v1.1)
 
 | Notebook | Topic |
 |---|---|
@@ -23,6 +23,7 @@ Tutorial notebooks that build quantum error correction from the basics, with sho
 | [15](notebooks/15_color_codes.ipynb) | Color-code memory |
 | [16](notebooks/16_surgery_magic_states.ipynb) | Lattice surgery and magic state distillation |
 | [17](notebooks/17_neural_decoder.ipynb) | A small neural decoder |
+| [18](notebooks/18_image_comparison.ipynb) | Quantum image encoding: comparing codes and decoders |
 
 ## Quick start
 
@@ -48,6 +49,7 @@ with illustrative constants, not a bosonic simulation.
 
 Notebooks 13 and 14 use code-capacity or phenomenological noise. Notebook 15 is circuit-level.
 
+Notebook 18 uses code-capacity noise applied at the logical-qubit level.
 Notebook 16 simulates lattice surgery without noise. Notebook 17 is circuit-level.
 
 The repository is hardware-independent: no device calibration or native gate set is modelled.
