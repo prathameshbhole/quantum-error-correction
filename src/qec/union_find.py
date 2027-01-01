@@ -9,7 +9,8 @@ class UnionFindDecoder:
         self.edges = []
         self.incident = [[] for _ in range(self.boundary + 1)]
         for u, v, data in matching.edges():
-            v = self.boundary if v is None else v
+            # a matching built from a check matrix lists its boundary as real nodes
+            u, v = (self.boundary if x is None or x in matching.boundary else x for x in (u, v))
             mask = sum(1 << i for i in data["fault_ids"])
             for node in (u, v):
                 self.incident[node].append(len(self.edges))
@@ -44,6 +45,8 @@ class UnionFindDecoder:
                             growth[e] = growth.get(e, 0) + 1
                             if growth[e] == 2:
                                 full.append(e)
+            if not any(self.incident[n] for r in odd for n in members[r]):
+                raise ValueError("syndrome cannot be matched on this graph")
             for e in full:
                 a, b = find(self.edges[e][0]), find(self.edges[e][1])
                 if a != b:
